@@ -467,6 +467,13 @@ html.deck-mode #research .research-main-v2{gap:32px}
 #research .research-role-v2 .actions{margin-top:0}
 #research .research-main-v2{align-items:start}
 @media screen and (min-width:851px){#research .research-service-v2{margin-top:-12px}}
+
+/* Keep the live dashboard and role links clear of the progress strip. */
+#research .research-service-v2 .traffic-live-frame{aspect-ratio:2.65;max-height:260px}
+#research .research-main-v2{flex-shrink:0}
+#research .research-progress-v2{flex-shrink:0;margin-top:4px}
+@media screen and (max-width:850px){#research .research-service-v2 .traffic-live-frame{aspect-ratio:1.95;max-height:none}}
+@media print{#research .research-service-v2 .traffic-live-frame{aspect-ratio:2.65;max-height:260px}}
 </style></head>
 <body><header><a class="brand" href="#home">SEOYOUNG CHOI.</a><nav aria-label="섹션 이동"><a href="#home">처음</a><a href="#overview">한눈에</a><a href="#ai">발제·AI</a><a href="#research">취재·데이터</a><a href="#video">제작·영상</a><a href="#marketing">확산·SNS</a><a href="#career">경력</a><a href="#contact">연락</a></nav><div class="header-actions"><button class="mode" id="mode-toggle" type="button">스크롤 보기</button><button class="print" onclick="window.print()">PDF로 저장</button></div></header>
 <main>
